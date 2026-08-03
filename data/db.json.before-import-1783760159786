@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "settings": {
+    "gameEpochReal": 1783758328947,
+    "gameEpochWorld": 1783670400000,
+    "gameSpeed": 10,
+    "mainSquare": {
+      "lat": 47.23286,
+      "lng": 7.65469,
+      "name": "Hauptplatz"
+    }
+  },
+  "users": [
+    {
+      "id": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "username": "admin",
+      "displayName": "Administrator",
+      "passwordHash": "$2b$12$4Plccb7UnnqwiZq9uffNA.V7yRjohR0HDl3srTHqi/aM7DlDTTst2",
+      "role": "admin",
+      "credits": 985,
+      "catFood": 10,
+      "createdAt": "2026-07-11T08:25:28.945Z"
+    },
+    {
+      "id": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "username": "gustaf",
+      "displayName": "Gustaf",
+      "passwordHash": "$2b$12$Gg1eu9DqHNHdhinBhfQVZurSlnaIzNtxEw7nEceJlk/ijzqNU7DoO",
+      "role": "user",
+      "credits": 500,
+      "catFood": 3,
+      "createdAt": "2026-07-11T08:33:20.581Z"
+    }
+  ],
+  "cats": [
+    {
+      "id": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Grey",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/1cde5012-c34c-4b89-a365-9daed48c3cb8.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "abilities": {
+        "strength": 44,
+        "agility": 59,
+        "instinct": 82,
+        "toughness": 53
+      },
+      "hunger": 9.1,
+      "lastHungerAt": "2026-07-11T08:55:11.276Z",
+      "lastFedAt": "2026-07-11T08:29:30.415Z",
+      "wins": 0,
+      "losses": 0,
+      "streak": 0,
+      "status": "frisch gefüttert",
+      "homeTerritoryId": "c57400a9-436e-4a27-92d5-e51b95f27df3",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": null,
+      "createdAt": "2026-07-11T08:29:11.276Z",
+      "updatedAt": "2026-07-11T08:29:11.276Z"
+    },
+    {
+      "id": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Mausi",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/7568e812-e486-41ef-84e0-8bcac5c2ac10.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "abilities": {
+        "strength": 45,
+        "agility": 65,
+        "instinct": 81,
+        "toughness": 56
+      },
+      "hunger": 20.75,
+      "lastHungerAt": "2026-07-11T08:54:59.093Z",
+      "lastFedAt": "2026-07-11T08:29:59.093Z",
+      "wins": 0,
+      "losses": 0,
+      "streak": 0,
+      "status": "streift umher",
+      "homeTerritoryId": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": null,
+      "createdAt": "2026-07-11T08:29:59.093Z",
+      "updatedAt": "2026-07-11T08:29:59.093Z"
+    },
+    {
+      "id": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Tiggi",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/4c7f5a9a-069d-443e-b667-5a7698eec334.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "abilities": {
+        "strength": 68,
+        "agility": 82,
+        "instinct": 77,
+        "toughness": 72
+      },
+      "hunger": 20.75,
+      "lastHungerAt": "2026-07-11T08:55:23.038Z",
+      "lastFedAt": "2026-07-11T08:30:23.038Z",
+      "wins": 0,
+      "losses": 0,
+      "streak": 0,
+      "status": "streift umher",
+      "homeTerritoryId": "b3aecb6f-bd80-4654-bd2f-6db97e0b840f",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": null,
+      "createdAt": "2026-07-11T08:30:23.038Z",
+      "updatedAt": "2026-07-11T08:30:23.038Z"
+    },
+    {
+      "id": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Peterlino",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/aa03b9f1-0a2a-4914-89f0-f9ae16a9a587.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.2184535,
+        "lng": 7.8012434
+      },
+      "abilities": {
+        "strength": 74,
+        "agility": 77,
+        "instinct": 55,
+        "toughness": 54
+      },
+      "hunger": 28.400000000000006,
+      "lastHungerAt": "2026-07-11T08:54:46.243Z",
+      "lastFedAt": "2026-07-11T08:30:46.243Z",
+      "wins": 0,
+      "losses": 1,
+      "streak": -1,
+      "status": "ohne Revier am Hauptplatz",
+      "homeTerritoryId": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-11T08:36:10.105Z",
+      "createdAt": "2026-07-11T08:30:46.243Z",
+      "updatedAt": "2026-07-11T08:30:46.243Z"
+    },
+    {
+      "id": "beab0b7f-0035-4052-a67d-6f9700ed20e3",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Gräneli",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/a18b3349-d512-46d5-8baf-ce01b31ef14a.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "abilities": {
+        "strength": 70,
+        "agility": 73,
+        "instinct": 81,
+        "toughness": 50
+      },
+      "hunger": 20.4,
+      "lastHungerAt": "2026-07-11T08:55:11.149Z",
+      "lastFedAt": "2026-07-11T08:31:11.149Z",
+      "wins": 0,
+      "losses": 0,
+      "streak": 0,
+      "status": "streift umher",
+      "homeTerritoryId": "88b1a47f-de65-41fd-bc30-f0284e2eddc3",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": null,
+      "createdAt": "2026-07-11T08:31:11.149Z",
+      "updatedAt": "2026-07-11T08:31:11.149Z"
+    },
+    {
+      "id": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "ownerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "name": "Neighbor",
+      "address": "Unterholz 5, 3380 Wangen an der Aare",
+      "photoUrl": "/uploads/c39c72b1-8175-416d-bb46-812b3d1d6310.png",
+      "registeredPosition": {
+        "lat": 47.2300284,
+        "lng": 7.6518268
+      },
+      "position": {
+        "lat": 47.2299961,
+        "lng": 7.6518167
+      },
+      "abilities": {
+        "strength": 48,
+        "agility": 83,
+        "instinct": 65,
+        "toughness": 81
+      },
+      "hunger": 31.000000000000007,
+      "lastHungerAt": "2026-07-11T08:55:15.768Z",
+      "lastFedAt": "2026-07-11T08:35:15.768Z",
+      "wins": 1,
+      "losses": 0,
+      "streak": 1,
+      "status": "Reviersieger",
+      "homeTerritoryId": "4f87822a-e873-4df7-b1e1-db7d9ba8df5c",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-11T08:36:10.105Z",
+      "createdAt": "2026-07-11T08:35:15.768Z",
+      "updatedAt": "2026-07-11T08:35:15.768Z"
+    }
+  ],
+  "territories": [
+    {
+      "id": "c57400a9-436e-4a27-92d5-e51b95f27df3",
+      "originalCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "ownerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "name": "Greys Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:29:11.276Z",
+      "captureCount": 0
+    },
+    {
+      "id": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "originalCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "ownerCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "name": "Mausis Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:29:59.093Z",
+      "captureCount": 0
+    },
+    {
+      "id": "b3aecb6f-bd80-4654-bd2f-6db97e0b840f",
+      "originalCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "ownerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "name": "Tiggis Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:30:23.038Z",
+      "captureCount": 0
+    },
+    {
+      "id": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "originalCatId": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "ownerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "name": "Peterlinos Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:36:05.105Z",
+      "captureCount": 1
+    },
+    {
+      "id": "88b1a47f-de65-41fd-bc30-f0284e2eddc3",
+      "originalCatId": "beab0b7f-0035-4052-a67d-6f9700ed20e3",
+      "ownerCatId": "beab0b7f-0035-4052-a67d-6f9700ed20e3",
+      "name": "Gränelis Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:31:11.149Z",
+      "captureCount": 0
+    },
+    {
+      "id": "4f87822a-e873-4df7-b1e1-db7d9ba8df5c",
+      "originalCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "ownerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "name": "Neighbors Revier",
+      "address": "Unterholz 5, 3380 Wangen an der Aare",
+      "center": {
+        "lat": 47.2300284,
+        "lng": 7.6518268
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:35:15.768Z",
+      "captureCount": 0
+    }
+  ],
+  "foodStations": [
+    {
+      "id": "9f17d6c9-46bd-4e89-b03b-27858e83c50c",
+      "name": "Futterstelle Hauptplatz",
+      "lat": 47.23286,
+      "lng": 7.65469,
+      "territoryId": null,
+      "infinite": true
+    },
+    {
+      "id": "d40b8ce6-36b9-4c0e-a01b-69027bbc2725",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "c57400a9-436e-4a27-92d5-e51b95f27df3",
+      "lat": 47.21568564813412,
+      "lng": 7.798298030991347,
+      "infinite": true
+    },
+    {
+      "id": "b38781e5-5b79-459c-afbe-b4b7df9ec9d1",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "lat": 47.21565447405927,
+      "lng": 7.7982433200780426,
+      "infinite": true
+    },
+    {
+      "id": "e51525cc-f025-419b-8883-125ffb62c752",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "b3aecb6f-bd80-4654-bd2f-6db97e0b840f",
+      "lat": 47.215485475764325,
+      "lng": 7.798329013608825,
+      "infinite": true
+    },
+    {
+      "id": "70527e2c-8208-4801-938c-66354dbe5cab",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "lat": 47.2155783321096,
+      "lng": 7.798527976000232,
+      "infinite": true
+    },
+    {
+      "id": "4d161146-7adf-4074-bab7-5579b5b5af9b",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "88b1a47f-de65-41fd-bc30-f0284e2eddc3",
+      "lat": 47.21553247611237,
+      "lng": 7.798235476122377,
+      "infinite": true
+    },
+    {
+      "id": "b8a6de88-bee9-405f-be70-b34d1ebe6416",
+      "name": "Futterstelle Unterholz 5, 3380 Wangen an der Aare",
+      "territoryId": "4f87822a-e873-4df7-b1e1-db7d9ba8df5c",
+      "lat": 47.229952175769185,
+      "lng": 7.651939050176597,
+      "infinite": true
+    }
+  ],
+  "fights": [
+    {
+      "id": "2278c3a4-8d6d-4cb2-9950-834f0cff9017",
+      "attackerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "defenderCatId": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "attackerName": "Neighbor",
+      "defenderName": "Peterlino",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 77,
+          "defender": 51,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 62,
+          "defender": 66,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 73,
+          "defender": 54,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 67,
+          "defender": 55,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 1,
+          "loser": 0
+        },
+        "agility": {
+          "winner": 3,
+          "loser": -1
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 1,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "createdAt": "2026-07-11T08:36:05.105Z"
+    }
+  ]
+}

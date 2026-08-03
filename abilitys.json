@@ -1,0 +1,24 @@
+{
+  "abilities": [
+    {"id":"krallenhieb","name":"Krallenhieb","type":"attack","power":75,"description":"Ein schneller Angriff mit ausgefahrenen Krallen."},
+    {"id":"doppelsprung","name":"Doppelsprung","type":"agility","power":68,"description":"Erhöht die Ausweichchance und ermöglicht einen Gegenangriff."},
+    {"id":"nachtjaeger","name":"Nachtjäger","type":"instinct","power":82,"description":"Verstärkt die Katze während der Nacht."},
+    {"id":"fellpanzer","name":"Fellpanzer","type":"defense","power":72,"description":"Das dichte Fell reduziert den erlittenen Schaden."},
+    {"id":"revierbruell","name":"Reviergebrüll","type":"territory","power":70,"description":"Schwächt Gegner im eigenen Revier."},
+    {"id":"blitzpfote","name":"Blitzpfote","type":"attack","power":88,"description":"Ein extrem schneller Pfotenangriff."},
+    {"id":"schattenlauf","name":"Schattenlauf","type":"agility","power":84,"description":"Die Katze bewegt sich lautlos und kann Angriffen ausweichen."},
+    {"id":"scharfer_instinkt","name":"Scharfer Instinkt","type":"instinct","power":78,"description":"Erkennt den nächsten Angriff des Gegners frühzeitig."},
+    {"id":"neun_leben","name":"Neun Leben","type":"defense","power":95,"description":"Verhindert einmal pro Kampf eine sichere Niederlage."},
+    {"id":"maeusejaeger","name":"Mäusejäger","type":"attack","power":65,"description":"Erhöht die Treffergenauigkeit schneller Angriffe."},
+    {"id":"dachakrobat","name":"Dachakrobat","type":"agility","power":80,"description":"Verbessert Balance, Geschwindigkeit und Ausweichchance."},
+    {"id":"adlerauge","name":"Adlerauge","type":"instinct","power":73,"description":"Findet Schwachstellen in der Verteidigung des Gegners."},
+    {"id":"sturkopf","name":"Sturkopf","type":"defense","power":76,"description":"Die Katze hält besonders starken Angriffen stand."},
+    {"id":"hinterhalt","name":"Hinterhalt","type":"attack","power":86,"description":"Der erste Angriff verursacht deutlich mehr Schaden."},
+    {"id":"futterrausch","name":"Futterrausch","type":"boost","power":69,"description":"Nach dem Fressen erhält die Katze einen vorübergehenden Kraftbonus."},
+    {"id":"revierkenntnis","name":"Revierkenntnis","type":"territory","power":81,"description":"Gewährt einen Kampfbonus im eigenen Revier."},
+    {"id":"kampfgeschrei","name":"Kampfgeschrei","type":"debuff","power":67,"description":"Verringert kurzzeitig den Instinkt des Gegners."},
+    {"id":"pfotenwirbel","name":"Pfotenwirbel","type":"attack","power":79,"description":"Eine schnelle Folge mehrerer Pfotenhiebe."},
+    {"id":"regeneration","name":"Regeneration","type":"healing","power":74,"description":"Stellt während des Kampfes einen Teil der Ausdauer wieder her."},
+    {"id":"alpha_katze","name":"Alpha-Katze","type":"legendary","power":92,"description":"Steigert im Revierkampf Stärke, Instinkt und Zähigkeit."}
+  ]
+}

@@ -1,0 +1,3487 @@
+{
+  "version": 1,
+  "settings": {
+    "gameEpochReal": 1783758328947,
+    "gameEpochWorld": 1783670400000,
+    "gameSpeed": 10,
+    "mainSquare": {
+      "lat": 47.23286,
+      "lng": 7.65469,
+      "name": "Hauptplatz"
+    }
+  },
+  "users": [
+    {
+      "id": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "username": "admin",
+      "displayName": "Administrator",
+      "passwordHash": "$2b$12$4Plccb7UnnqwiZq9uffNA.V7yRjohR0HDl3srTHqi/aM7DlDTTst2",
+      "role": "admin",
+      "credits": 283,
+      "catFood": 18,
+      "createdAt": "2026-07-11T08:25:28.945Z",
+      "foodInventory": {
+        "knusperhappen": 10,
+        "huehnchen_menu": 0,
+        "lachs_power": 8,
+        "champion_festmahl": 0
+      }
+    },
+    {
+      "id": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "username": "gustaf",
+      "displayName": "Gustaf",
+      "passwordHash": "$2b$12$Gg1eu9DqHNHdhinBhfQVZurSlnaIzNtxEw7nEceJlk/ijzqNU7DoO",
+      "role": "user",
+      "credits": 216,
+      "catFood": 13,
+      "createdAt": "2026-07-11T08:33:20.581Z",
+      "foodInventory": {
+        "knusperhappen": 0,
+        "huehnchen_menu": 13,
+        "lachs_power": 0,
+        "champion_festmahl": 0
+      }
+    }
+  ],
+  "cats": [
+    {
+      "id": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Grey",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/1cde5012-c34c-4b89-a365-9daed48c3cb8.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.215485475764325,
+        "lng": 7.798329013608825
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 66
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 82
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 100
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 75
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:12:11.276Z",
+      "lastFedAt": "2026-07-15T05:08:00.222Z",
+      "wins": 10,
+      "losses": 6,
+      "streak": 3,
+      "status": "Reviersieger",
+      "homeTerritoryId": "c57400a9-436e-4a27-92d5-e51b95f27df3",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-15T05:09:32.264Z",
+      "createdAt": "2026-07-11T08:29:11.276Z",
+      "updatedAt": "2026-07-15T05:07:44.461Z",
+      "inventory": [
+        {
+          "id": "5b0922c9-2bc8-41a2-872e-fbc62a444c5c",
+          "sourceItemId": "ca496033-1342-4fa1-adb9-271a88b67028",
+          "abilityId": "blitzpfote",
+          "name": "Blitzpfote-Boost",
+          "boost": 10,
+          "collectedAt": "2026-07-12T05:36:36.547Z"
+        }
+      ],
+      "captures": 1,
+      "roamPausedUntil": null
+    },
+    {
+      "id": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Mausi",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/7568e812-e486-41ef-84e0-8bcac5c2ac10.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.23286,
+        "lng": 7.65469
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 46
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 71
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 83
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 59
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:11:59.093Z",
+      "lastFedAt": "2026-07-15T05:06:24.157Z",
+      "wins": 2,
+      "losses": 4,
+      "streak": -1,
+      "status": "frisch gefüttert: Lachs-Power",
+      "homeTerritoryId": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-14T19:31:17.367Z",
+      "createdAt": "2026-07-11T08:29:59.093Z",
+      "updatedAt": "2026-07-12T09:33:43.549Z",
+      "inventory": [],
+      "captures": 1,
+      "roamPausedUntil": null
+    },
+    {
+      "id": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Tiggi",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/4c7f5a9a-069d-443e-b667-5a7698eec334.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.215687748134116,
+        "lng": 7.798299230991347
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 72
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 91
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 83
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 80
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:12:23.038Z",
+      "lastFedAt": "2026-07-15T05:06:27.464Z",
+      "wins": 2,
+      "losses": 1,
+      "streak": 2,
+      "status": "frisch gefüttert: Lachs-Power",
+      "homeTerritoryId": "b3aecb6f-bd80-4654-bd2f-6db97e0b840f",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-12T08:53:18.822Z",
+      "createdAt": "2026-07-11T08:30:23.038Z",
+      "updatedAt": "2026-07-12T08:53:27.927Z",
+      "inventory": [
+        {
+          "id": "4286bd60-ce69-4796-82f1-2be116843bcc",
+          "sourceItemId": "9f5e8119-fb18-4764-99ab-eb2e7d63a145",
+          "abilityId": "revierbruell",
+          "name": "Reviergebrüll-Boost",
+          "boost": 9,
+          "collectedAt": "2026-07-12T05:38:44.215Z"
+        },
+        {
+          "id": "d701d4bc-d448-4a79-bf68-1620767aaf97",
+          "sourceItemId": "b55f44f7-eab2-44a1-b197-328dab6ffa54",
+          "abilityId": "maeusejaeger",
+          "name": "Mäusejäger-Boost",
+          "boost": 5,
+          "collectedAt": "2026-07-12T05:38:58.271Z"
+        }
+      ],
+      "captures": 2,
+      "roamPausedUntil": null
+    },
+    {
+      "id": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Peterlino",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/aa03b9f1-0a2a-4914-89f0-f9ae16a9a587.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.23286,
+        "lng": 7.65469
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 74
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 77
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 55
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 54
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:12:46.243Z",
+      "lastFedAt": "2026-07-15T05:06:30.971Z",
+      "wins": 0,
+      "losses": 1,
+      "streak": -1,
+      "status": "frisch gefüttert: Lachs-Power",
+      "homeTerritoryId": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-11T08:36:10.105Z",
+      "createdAt": "2026-07-11T08:30:46.243Z",
+      "updatedAt": "2026-07-12T04:50:39.620Z",
+      "inventory": [],
+      "captures": 0,
+      "roamPausedUntil": null
+    },
+    {
+      "id": "beab0b7f-0035-4052-a67d-6f9700ed20e3",
+      "ownerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "name": "Gräneli",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "photoUrl": "/uploads/a18b3349-d512-46d5-8baf-ce01b31ef14a.jpg",
+      "registeredPosition": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "position": {
+        "lat": 47.21552078319977,
+        "lng": 7.7983268098963
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 70
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 73
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 81
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 50
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:12:11.149Z",
+      "lastFedAt": "2026-07-15T05:08:37.033Z",
+      "wins": 0,
+      "losses": 0,
+      "streak": 0,
+      "status": "frisch gefüttert: Lachs-Power",
+      "homeTerritoryId": "88b1a47f-de65-41fd-bc30-f0284e2eddc3",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": null,
+      "createdAt": "2026-07-11T08:31:11.149Z",
+      "updatedAt": "2026-07-12T04:47:54.959Z",
+      "inventory": [],
+      "captures": 0,
+      "roamPausedUntil": null
+    },
+    {
+      "id": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "ownerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "name": "Neighbor",
+      "address": "Unterholz 5, 3380 Wangen an der Aare",
+      "photoUrl": "/uploads/c39c72b1-8175-416d-bb46-812b3d1d6310.png",
+      "registeredPosition": {
+        "lat": 47.2300284,
+        "lng": 7.6518268
+      },
+      "position": {
+        "lat": 47.230094248134115,
+        "lng": 7.651745830991348
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 79
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 100
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 100
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 100
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:12:15.768Z",
+      "lastFedAt": "2026-07-15T05:04:45.482Z",
+      "wins": 11,
+      "losses": 1,
+      "streak": 8,
+      "status": "Duellsieger",
+      "homeTerritoryId": "4f87822a-e873-4df7-b1e1-db7d9ba8df5c",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-15T05:06:56.177Z",
+      "createdAt": "2026-07-11T08:35:15.768Z",
+      "updatedAt": "2026-07-14T19:32:15.980Z",
+      "inventory": [],
+      "captures": 2,
+      "roamPausedUntil": null
+    },
+    {
+      "id": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "ownerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "name": "Rogger",
+      "address": "Unterholz 20, 3380 Wangen an der Aare",
+      "photoUrl": "/uploads/89ecfcfe-2b01-4b91-af4f-988c73272beb.png",
+      "registeredPosition": {
+        "lat": 47.2300143,
+        "lng": 7.6517996
+      },
+      "position": {
+        "lat": 47.23286,
+        "lng": 7.65469
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 44
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 51
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 51
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 31
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:11:53.089Z",
+      "lastFedAt": "2026-07-15T05:05:04.549Z",
+      "wins": 0,
+      "losses": 8,
+      "streak": -8,
+      "status": "erholt sich",
+      "homeTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-15T05:09:08.265Z",
+      "createdAt": "2026-07-11T15:34:53.089Z",
+      "updatedAt": "2026-07-11T15:34:53.089Z",
+      "inventory": [],
+      "captures": 0,
+      "roamPausedUntil": null
+    },
+    {
+      "id": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "ownerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "name": "Penelope",
+      "address": "Unterholz 20, 3380 Wangen an der Aare",
+      "photoUrl": "/uploads/fe6f701b-4f3f-4c92-87ff-ae0f844e67cd.png",
+      "registeredPosition": {
+        "lat": 47.230008,
+        "lng": 7.6517942
+      },
+      "position": {
+        "lat": 47.23286,
+        "lng": 7.65469
+      },
+      "abilities": [
+        {
+          "id": "krallenhieb",
+          "name": "Krallenhieb",
+          "type": "attack",
+          "power": 75,
+          "description": "Ein schneller Angriff mit ausgefahrenen Krallen.",
+          "value": 57
+        },
+        {
+          "id": "doppelsprung",
+          "name": "Doppelsprung",
+          "type": "agility",
+          "power": 68,
+          "description": "Erhöht die Ausweichchance und ermöglicht einen Gegenangriff.",
+          "value": 42
+        },
+        {
+          "id": "scharfer_instinkt",
+          "name": "Scharfer Instinkt",
+          "type": "instinct",
+          "power": 78,
+          "description": "Erkennt den nächsten Angriff des Gegners frühzeitig.",
+          "value": 60
+        },
+        {
+          "id": "fellpanzer",
+          "name": "Fellpanzer",
+          "type": "defense",
+          "power": 72,
+          "description": "Das dichte Fell reduziert den erlittenen Schaden.",
+          "value": 71
+        }
+      ],
+      "hunger": 100,
+      "lastHungerAt": "2026-07-15T10:12:22.733Z",
+      "lastFedAt": "2026-07-15T05:05:00.453Z",
+      "wins": 1,
+      "losses": 5,
+      "streak": -4,
+      "status": "erholt sich",
+      "homeTerritoryId": "2a43cfee-9c27-4cb6-91ac-22120e34e033",
+      "eatingReadyAt": null,
+      "eatingStationId": null,
+      "fightCooldownUntil": "2026-07-15T05:09:32.264Z",
+      "createdAt": "2026-07-11T15:36:22.733Z",
+      "updatedAt": "2026-07-11T15:36:22.733Z",
+      "inventory": [],
+      "captures": 0,
+      "roamPausedUntil": null
+    }
+  ],
+  "territories": [
+    {
+      "id": "c57400a9-436e-4a27-92d5-e51b95f27df3",
+      "originalCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "ownerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "name": "Greys Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-14T19:30:33.847Z",
+      "captureCount": 1
+    },
+    {
+      "id": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "originalCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "ownerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "name": "Mausis Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-12T04:46:07.575Z",
+      "captureCount": 2
+    },
+    {
+      "id": "b3aecb6f-bd80-4654-bd2f-6db97e0b840f",
+      "originalCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "ownerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "name": "Tiggis Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:30:23.038Z",
+      "captureCount": 0
+    },
+    {
+      "id": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "originalCatId": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "ownerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "name": "Peterlinos Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:36:05.105Z",
+      "captureCount": 1
+    },
+    {
+      "id": "88b1a47f-de65-41fd-bc30-f0284e2eddc3",
+      "originalCatId": "beab0b7f-0035-4052-a67d-6f9700ed20e3",
+      "ownerCatId": "beab0b7f-0035-4052-a67d-6f9700ed20e3",
+      "name": "Gränelis Revier",
+      "address": "Elzweg 16, 4900 Langenthal",
+      "center": {
+        "lat": 47.2155896,
+        "lng": 7.7983701
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:31:11.149Z",
+      "captureCount": 0
+    },
+    {
+      "id": "4f87822a-e873-4df7-b1e1-db7d9ba8df5c",
+      "originalCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "ownerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "name": "Neighbors Revier",
+      "address": "Unterholz 5, 3380 Wangen an der Aare",
+      "center": {
+        "lat": 47.2300284,
+        "lng": 7.6518268
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-11T08:35:15.768Z",
+      "captureCount": 0
+    },
+    {
+      "id": "46433029-2c11-41a3-9683-bd64f548400f",
+      "originalCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "ownerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "name": "Roggers Revier",
+      "address": "Unterholz 20, 3380 Wangen an der Aare",
+      "center": {
+        "lat": 47.2300143,
+        "lng": 7.6517996
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-14T19:31:12.368Z",
+      "captureCount": 7
+    },
+    {
+      "id": "2a43cfee-9c27-4cb6-91ac-22120e34e033",
+      "originalCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "ownerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "name": "Penelopes Revier",
+      "address": "Unterholz 20, 3380 Wangen an der Aare",
+      "center": {
+        "lat": 47.230008,
+        "lng": 7.6517942
+      },
+      "radius": 20,
+      "capturedAt": "2026-07-12T08:53:13.822Z",
+      "captureCount": 4
+    }
+  ],
+  "foodStations": [
+    {
+      "id": "9f17d6c9-46bd-4e89-b03b-27858e83c50c",
+      "name": "Futterstelle Hauptplatz",
+      "lat": 47.23286,
+      "lng": 7.65469,
+      "territoryId": null,
+      "infinite": true
+    },
+    {
+      "id": "d40b8ce6-36b9-4c0e-a01b-69027bbc2725",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "c57400a9-436e-4a27-92d5-e51b95f27df3",
+      "lat": 47.21568564813412,
+      "lng": 7.798298030991347,
+      "infinite": true
+    },
+    {
+      "id": "b38781e5-5b79-459c-afbe-b4b7df9ec9d1",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "lat": 47.21565447405927,
+      "lng": 7.7982433200780426,
+      "infinite": true
+    },
+    {
+      "id": "e51525cc-f025-419b-8883-125ffb62c752",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "b3aecb6f-bd80-4654-bd2f-6db97e0b840f",
+      "lat": 47.215485475764325,
+      "lng": 7.798329013608825,
+      "infinite": true
+    },
+    {
+      "id": "70527e2c-8208-4801-938c-66354dbe5cab",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "lat": 47.2155783321096,
+      "lng": 7.798527976000232,
+      "infinite": true
+    },
+    {
+      "id": "4d161146-7adf-4074-bab7-5579b5b5af9b",
+      "name": "Futterstelle Elzweg 16, 4900 Langenthal",
+      "territoryId": "88b1a47f-de65-41fd-bc30-f0284e2eddc3",
+      "lat": 47.21553247611237,
+      "lng": 7.798235476122377,
+      "infinite": true
+    },
+    {
+      "id": "b8a6de88-bee9-405f-be70-b34d1ebe6416",
+      "name": "Futterstelle Unterholz 5, 3380 Wangen an der Aare",
+      "territoryId": "4f87822a-e873-4df7-b1e1-db7d9ba8df5c",
+      "lat": 47.229952175769185,
+      "lng": 7.651939050176597,
+      "infinite": true
+    },
+    {
+      "id": "e978c618-4ecc-4a6a-a52b-979cde2c24c3",
+      "name": "Futterstelle Unterholz 20, 3380 Wangen an der Aare",
+      "territoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "lat": 47.22990848319977,
+      "lng": 7.6517693098963,
+      "infinite": true
+    },
+    {
+      "id": "099a4176-c086-426f-883a-43ec295dc8d3",
+      "name": "Futterstelle Unterholz 20, 3380 Wangen an der Aare",
+      "territoryId": "2a43cfee-9c27-4cb6-91ac-22120e34e033",
+      "lat": 47.23011578092294,
+      "lng": 7.6517969704937965,
+      "infinite": true
+    }
+  ],
+  "fights": [
+    {
+      "id": "2278c3a4-8d6d-4cb2-9950-834f0cff9017",
+      "attackerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "defenderCatId": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "attackerName": "Neighbor",
+      "defenderName": "Peterlino",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "8f9904eb-91e1-4666-abed-504c037dfdb1",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 77,
+          "defender": 51,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 62,
+          "defender": 66,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 73,
+          "defender": 54,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 67,
+          "defender": 55,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 1,
+          "loser": 0
+        },
+        "agility": {
+          "winner": 3,
+          "loser": -1
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 1,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": "944dc8a7-6354-49d9-a2bd-90c28c5b2fb1",
+      "createdAt": "2026-07-11T08:36:05.105Z"
+    },
+    {
+      "id": "187e1b35-16d9-4e89-9e12-9b9642ef51da",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Grey",
+      "defenderName": "Neighbor",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 81,
+          "defender": 82,
+          "winner": "defender"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 42,
+          "defender": 66,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 61,
+          "defender": 62,
+          "winner": "defender"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 68,
+          "defender": 58,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 2,
+          "loser": -1
+        },
+        "agility": {
+          "winner": 3,
+          "loser": 0
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": -2
+        }
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-11T08:57:01.056Z"
+    },
+    {
+      "id": "754c31ee-6989-4d17-b472-df595828158d",
+      "attackerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "defenderCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "attackerName": "Neighbor",
+      "defenderName": "Mausi",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 77,
+          "defender": 59,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 62,
+          "defender": 30,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 66,
+          "defender": 46,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 69,
+          "defender": 66,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 3,
+          "loser": -1
+        },
+        "agility": {
+          "winner": 2,
+          "loser": 0
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": -1
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "createdAt": "2026-07-11T15:37:37.971Z"
+    },
+    {
+      "id": "ba287b2a-ff35-417e-a069-dd6153eb36c7",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Grey",
+      "defenderName": "Neighbor",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 63,
+          "defender": 59,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 56,
+          "defender": 66,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 50,
+          "defender": 45,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 73,
+          "defender": 63,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 2,
+          "loser": -1
+        },
+        "agility": {
+          "winner": 2,
+          "loser": 0
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": "31219a1c-f121-457d-bbfc-a9c926521f5f",
+      "createdAt": "2026-07-12T04:46:07.575Z"
+    },
+    {
+      "id": "ccc4d104-ff3a-4853-a5c5-d7454c641843",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Grey",
+      "defenderName": "Rogger",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 71,
+          "defender": 46,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 57,
+          "defender": 48,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 57,
+          "defender": 51,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 69,
+          "defender": 36,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 1,
+          "loser": -2
+        },
+        "agility": {
+          "winner": 3,
+          "loser": -2
+        },
+        "instinct": {
+          "winner": 3,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 1,
+          "loser": -2
+        }
+      },
+      "capturedTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "createdAt": "2026-07-12T04:46:16.066Z"
+    },
+    {
+      "id": "d038b4a6-9c7a-49d5-ba75-64b941eb87ad",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "attackerName": "Grey",
+      "defenderName": "Penelope",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 72,
+          "defender": 42,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 53,
+          "defender": 35,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 40,
+          "defender": 46,
+          "winner": "defender"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 57,
+          "defender": 71,
+          "winner": "defender"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 2,
+          "loser": 0
+        },
+        "agility": {
+          "winner": 1,
+          "loser": -2
+        },
+        "instinct": {
+          "winner": 1,
+          "loser": -1
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": 0
+        }
+      },
+      "capturedTerritoryId": "2a43cfee-9c27-4cb6-91ac-22120e34e033",
+      "createdAt": "2026-07-12T04:46:22.223Z"
+    },
+    {
+      "id": "ef7507f0-a5c8-41d8-acfb-d10a79e111a0",
+      "attackerCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Mausi",
+      "defenderName": "Neighbor",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 73,
+          "defender": 54,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 42,
+          "defender": 62,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 32,
+          "defender": 56,
+          "winner": "defender"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 73,
+          "defender": 58,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 1,
+          "loser": -1
+        },
+        "agility": {
+          "winner": 3,
+          "loser": -1
+        },
+        "instinct": {
+          "winner": 3,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-12T04:46:41.771Z"
+    },
+    {
+      "id": "1cec62dc-6f59-4317-9506-aca4180ea85a",
+      "attackerCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Mausi",
+      "defenderName": "Rogger",
+      "winnerCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "winnerName": "Mausi",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 75,
+          "defender": 61,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 43,
+          "defender": 35,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 31,
+          "defender": 22,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 62,
+          "defender": 53,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 1,
+          "loser": -1
+        },
+        "agility": {
+          "winner": 1,
+          "loser": -2
+        },
+        "instinct": {
+          "winner": 3,
+          "loser": 0
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": -2
+        }
+      },
+      "capturedTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "createdAt": "2026-07-12T04:46:47.507Z"
+    },
+    {
+      "id": "17ef76ee-9f7a-4260-abbb-a63f651ef1fe",
+      "attackerCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "defenderCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "attackerName": "Mausi",
+      "defenderName": "Penelope",
+      "winnerCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "winnerName": "Penelope",
+      "loserCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 58,
+          "defender": 49,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 42,
+          "defender": 42,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 33,
+          "defender": 70,
+          "winner": "defender"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 48,
+          "defender": 59,
+          "winner": "defender"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 1,
+          "loser": 0
+        },
+        "agility": {
+          "winner": 3,
+          "loser": 0
+        },
+        "instinct": {
+          "winner": 3,
+          "loser": 0
+        },
+        "toughness": {
+          "winner": 1,
+          "loser": 0
+        }
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-12T04:46:54.858Z"
+    },
+    {
+      "id": "189b73a0-962b-4119-bb29-5e3a4bf2d5cf",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Grey",
+      "defenderName": "Neighbor",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 93,
+          "defender": 65,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 61,
+          "defender": 73,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 44,
+          "defender": 50,
+          "winner": "defender"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 64,
+          "defender": 71,
+          "winner": "defender"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 2,
+          "loser": 0
+        },
+        "agility": {
+          "winner": 3,
+          "loser": 0
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": -1
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-12T04:48:24.483Z"
+    },
+    {
+      "id": "31b66f0f-bd17-49ab-a5b4-71b3f59fa421",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Grey",
+      "defenderName": "Neighbor",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 83,
+          "defender": 62,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 43,
+          "defender": 65,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 43,
+          "defender": 59,
+          "winner": "defender"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 75,
+          "defender": 78,
+          "winner": "defender"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 3,
+          "loser": 0
+        },
+        "agility": {
+          "winner": 3,
+          "loser": 0
+        },
+        "instinct": {
+          "winner": 3,
+          "loser": 0
+        },
+        "toughness": {
+          "winner": 1,
+          "loser": 0
+        }
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-12T04:48:30.776Z"
+    },
+    {
+      "id": "42b474bd-161f-44ca-851f-ec67100d1fff",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Grey",
+      "defenderName": "Rogger",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 88,
+          "defender": 37,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 57,
+          "defender": 55,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 50,
+          "defender": 26,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 70,
+          "defender": 25,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 3,
+          "loser": -2
+        },
+        "agility": {
+          "winner": 3,
+          "loser": 0
+        },
+        "instinct": {
+          "winner": 3,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 2,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "createdAt": "2026-07-12T04:48:40.226Z"
+    },
+    {
+      "id": "c074f5e7-45e2-4f98-bc17-cf5f11f0416c",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "attackerName": "Grey",
+      "defenderName": "Penelope",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 83,
+          "defender": 51,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 53,
+          "defender": 53,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 56,
+          "defender": 66,
+          "winner": "defender"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 64,
+          "defender": 47,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 2,
+          "loser": -1
+        },
+        "agility": {
+          "winner": 3,
+          "loser": -1
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": 0
+        },
+        "toughness": {
+          "winner": 3,
+          "loser": -1
+        }
+      },
+      "capturedTerritoryId": "2a43cfee-9c27-4cb6-91ac-22120e34e033",
+      "createdAt": "2026-07-12T04:48:48.935Z"
+    },
+    {
+      "id": "0b8788db-031b-447c-9826-e604a2e28d01",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Grey",
+      "defenderName": "Rogger",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 72,
+          "defender": 46,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 67,
+          "defender": 29,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 48,
+          "defender": 33,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 67,
+          "defender": 50,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": {
+        "strength": {
+          "winner": 2,
+          "loser": 0
+        },
+        "agility": {
+          "winner": 3,
+          "loser": -1
+        },
+        "instinct": {
+          "winner": 2,
+          "loser": -2
+        },
+        "toughness": {
+          "winner": 2,
+          "loser": -2
+        }
+      },
+      "capturedTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "createdAt": "2026-07-12T04:49:07.117Z"
+    },
+    {
+      "id": "433004bb-d5b8-45c0-bd7f-452379d45ec6",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Grey",
+      "defenderName": "Rogger",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 196,
+          "defender": 130,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 166,
+          "defender": 117,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 136,
+          "defender": 96,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 173,
+          "defender": 117,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 2,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 4,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 4,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 6,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": 0
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "createdAt": "2026-07-12T05:36:53.352Z"
+    },
+    {
+      "id": "4b28617d-e2a9-4fb4-8138-05a5f6c80499",
+      "attackerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Tiggi",
+      "defenderName": "Neighbor",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 191,
+          "defender": 200,
+          "winner": "defender"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 171,
+          "defender": 175,
+          "winner": "defender"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 160,
+          "defender": 158,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 180,
+          "defender": 190,
+          "winner": "defender"
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 4,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 3,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 4,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -1
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 3,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -2
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-12T08:51:36.827Z"
+    },
+    {
+      "id": "5ed943c9-cd7b-48d8-a820-164b86bb1fa6",
+      "attackerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "defenderCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "attackerName": "Tiggi",
+      "defenderName": "Penelope",
+      "winnerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "winnerName": "Tiggi",
+      "loserCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 193,
+          "defender": 144,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 164,
+          "defender": 137,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 148,
+          "defender": 131,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 173,
+          "defender": 143,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 2,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -1
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 6,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 5,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 5,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": 0
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": "2a43cfee-9c27-4cb6-91ac-22120e34e033",
+      "createdAt": "2026-07-12T08:52:49.123Z"
+    },
+    {
+      "id": "0f95ae0a-4fbf-4717-b197-43b21510d08c",
+      "attackerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "defenderCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "attackerName": "Tiggi",
+      "defenderName": "Penelope",
+      "winnerCatId": "be2764b4-e23d-49b8-967f-bf1375048a2a",
+      "winnerName": "Tiggi",
+      "loserCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 208,
+          "defender": 146,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 186,
+          "defender": 140,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 173,
+          "defender": 145,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 193,
+          "defender": 145,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 4,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 5,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 2,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 5,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -3
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": "2a43cfee-9c27-4cb6-91ac-22120e34e033",
+      "createdAt": "2026-07-12T08:53:13.822Z"
+    },
+    {
+      "id": "a49a9f61-765b-406f-ac7f-57b6440383bc",
+      "attackerCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Mausi",
+      "defenderName": "Rogger",
+      "winnerCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "winnerName": "Mausi",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "attacker": 166,
+          "defender": 125,
+          "winner": "attacker"
+        },
+        {
+          "label": "Erster Sprung",
+          "attacker": 145,
+          "defender": 122,
+          "winner": "attacker"
+        },
+        {
+          "label": "Revierduell",
+          "attacker": 113,
+          "defender": 102,
+          "winner": "attacker"
+        },
+        {
+          "label": "Nervenprobe",
+          "attacker": 158,
+          "defender": 102,
+          "winner": "attacker"
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 2,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 6,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 4,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -1
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 2,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -1
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "createdAt": "2026-07-12T09:33:55.998Z"
+    },
+    {
+      "id": "009fcf88-27a4-4726-932e-03eca70800d2",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Grey",
+      "defenderName": "Neighbor",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "icon": "🌒",
+          "attacker": 196,
+          "defender": 208,
+          "winner": "defender",
+          "critical": false,
+          "points": 1,
+          "margin": 12,
+          "event": "Neighbor behauptet sich.",
+          "momentum": {
+            "attacker": 0,
+            "defender": 1
+          }
+        },
+        {
+          "label": "Erster Sprung",
+          "icon": "💨",
+          "attacker": 166,
+          "defender": 180,
+          "winner": "defender",
+          "critical": false,
+          "points": 1,
+          "margin": 14,
+          "event": "Neighbor behauptet sich.",
+          "momentum": {
+            "attacker": 0,
+            "defender": 2
+          }
+        },
+        {
+          "label": "Pfotenwirbel",
+          "icon": "🐾",
+          "attacker": 165,
+          "defender": 208,
+          "winner": "defender",
+          "critical": true,
+          "points": 2,
+          "margin": 42,
+          "event": "Neighbor kontert spektakulär!",
+          "momentum": {
+            "attacker": 0,
+            "defender": 3
+          }
+        },
+        {
+          "label": "Revierduell",
+          "icon": "⚔️",
+          "attacker": 147,
+          "defender": 181,
+          "winner": "defender",
+          "critical": true,
+          "points": 2,
+          "margin": 34,
+          "event": "Neighbor kontert spektakulär!",
+          "momentum": {
+            "attacker": 0,
+            "defender": 3
+          }
+        },
+        {
+          "label": "Nervenprobe",
+          "icon": "🔥",
+          "attacker": 181,
+          "defender": 214,
+          "winner": "defender",
+          "critical": true,
+          "points": 2,
+          "margin": 33,
+          "event": "Neighbor kontert spektakulär!",
+          "momentum": {
+            "attacker": 0,
+            "defender": 3
+          }
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 6,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 0,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 4,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 4,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -3
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "points": {
+        "attacker": 0,
+        "defender": 8
+      },
+      "tactics": {
+        "attacker": {
+          "id": "balanced",
+          "label": "Ausgewogen",
+          "icon": "⚖️"
+        },
+        "defender": {
+          "id": "guard",
+          "label": "Fellbollwerk",
+          "icon": "🛡️"
+        }
+      },
+      "coinReward": 50,
+      "rewardedOwnerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-14T19:28:27.200Z"
+    },
+    {
+      "id": "dd729596-70d0-44e6-af24-81a362694a7a",
+      "attackerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "defenderCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "attackerName": "Neighbor",
+      "defenderName": "Grey",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "icon": "🌒",
+          "attacker": 216,
+          "defender": 189,
+          "winner": "attacker",
+          "critical": false,
+          "points": 1,
+          "margin": 27,
+          "event": "Neighbor gewinnt die Phase knapp.",
+          "momentum": {
+            "attacker": 1,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Erster Sprung",
+          "icon": "💨",
+          "attacker": 200,
+          "defender": 176,
+          "winner": "attacker",
+          "critical": false,
+          "points": 1,
+          "margin": 25,
+          "event": "Neighbor gewinnt die Phase knapp.",
+          "momentum": {
+            "attacker": 2,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Pfotenwirbel",
+          "icon": "🐾",
+          "attacker": 210,
+          "defender": 172,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 38,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Revierduell",
+          "icon": "⚔️",
+          "attacker": 187,
+          "defender": 139,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 48,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Nervenprobe",
+          "icon": "🔥",
+          "attacker": 217,
+          "defender": 176,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 41,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          }
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 2,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 0,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 6,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 0,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -2
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "points": {
+        "attacker": 8,
+        "defender": 0
+      },
+      "tactics": {
+        "attacker": {
+          "id": "balanced",
+          "label": "Ausgewogen",
+          "icon": "⚖️"
+        },
+        "defender": {
+          "id": "power",
+          "label": "Krallensturm",
+          "icon": "⚡"
+        }
+      },
+      "coinReward": 50,
+      "rewardedOwnerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": "c57400a9-436e-4a27-92d5-e51b95f27df3",
+      "createdAt": "2026-07-14T19:30:33.847Z"
+    },
+    {
+      "id": "c4286fe1-0aaf-4e23-8827-4c1d573adb51",
+      "attackerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "defenderCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "attackerName": "Neighbor",
+      "defenderName": "Mausi",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "b944cfd6-d4f7-40ee-9294-3305a737510d",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "icon": "🌒",
+          "attacker": 240,
+          "defender": 160,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 79,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 1,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Erster Sprung",
+          "icon": "💨",
+          "attacker": 228,
+          "defender": 141,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 86,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 2,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Pfotenwirbel",
+          "icon": "🐾",
+          "attacker": 238,
+          "defender": 144,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 94,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Revierduell",
+          "icon": "⚔️",
+          "attacker": 204,
+          "defender": 121,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 84,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          }
+        },
+        {
+          "label": "Nervenprobe",
+          "icon": "🔥",
+          "attacker": 234,
+          "defender": 154,
+          "winner": "attacker",
+          "critical": true,
+          "points": 2,
+          "margin": 80,
+          "event": "Neighbor landet einen Volltreffer!",
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          }
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 3,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 0,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 6,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 0,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": 0
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "points": {
+        "attacker": 10,
+        "defender": 0
+      },
+      "tactics": {
+        "attacker": {
+          "id": "ambush",
+          "label": "Schattenangriff",
+          "icon": "🌑"
+        },
+        "defender": {
+          "id": "balanced",
+          "label": "Ausgewogen",
+          "icon": "⚖️"
+        }
+      },
+      "coinReward": 50,
+      "rewardedOwnerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": "46433029-2c11-41a3-9683-bd64f548400f",
+      "createdAt": "2026-07-14T19:31:12.368Z"
+    },
+    {
+      "id": "a19c05f3-09b9-42bc-8e35-b6fe425e4b39",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "attackerName": "Grey",
+      "defenderName": "Neighbor",
+      "winnerCatId": "fbea14ce-fb17-481e-8ee2-92fab815bb6b",
+      "winnerName": "Neighbor",
+      "loserCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "icon": "🌒",
+          "attacker": 206,
+          "defender": 230,
+          "winner": "defender",
+          "critical": false,
+          "close": false,
+          "points": 1,
+          "margin": 24,
+          "event": "Neighbor setzt Doppelsprung ein und gewinnt die Phase knapp gegen Grey.",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 22,
+          "finisher": false,
+          "momentum": {
+            "attacker": 0,
+            "defender": 1
+          },
+          "hp": {
+            "attacker": 78,
+            "defender": 100
+          }
+        },
+        {
+          "label": "Erster Sprung",
+          "icon": "💨",
+          "attacker": 167,
+          "defender": 219,
+          "winner": "defender",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 52,
+          "event": "Ein perfekt getimter Doppelsprung von Neighbor erschüttert Grey bis auf die Krallenspitzen!",
+          "attackerMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 0,
+            "defender": 2
+          },
+          "hp": {
+            "attacker": 36,
+            "defender": 100
+          }
+        },
+        {
+          "label": "Pfotenwirbel",
+          "icon": "🐾",
+          "attacker": 168,
+          "defender": 219,
+          "winner": "defender",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 51,
+          "event": "Doppelsprung! Neighbor durchbricht die Deckung von Grey spektakulär!",
+          "attackerMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 0,
+            "defender": 3
+          },
+          "hp": {
+            "attacker": 10,
+            "defender": 100
+          }
+        },
+        {
+          "label": "Revierduell",
+          "icon": "⚔️",
+          "attacker": 140,
+          "defender": 211,
+          "winner": "defender",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 71,
+          "event": "Fellpanzer! Neighbor durchbricht die Deckung von Grey spektakulär!",
+          "attackerMove": {
+            "id": "fellpanzer",
+            "name": "Fellpanzer",
+            "type": "defense"
+          },
+          "defenderMove": {
+            "id": "fellpanzer",
+            "name": "Fellpanzer",
+            "type": "defense"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 0,
+            "defender": 3
+          },
+          "hp": {
+            "attacker": 10,
+            "defender": 100
+          }
+        },
+        {
+          "label": "Nervenprobe",
+          "icon": "🔥",
+          "attacker": 188,
+          "defender": 246,
+          "winner": "defender",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 58,
+          "event": "Scharfer Instinkt! Neighbor durchbricht die Deckung von Grey spektakulär!",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "damage": 42,
+          "finisher": true,
+          "momentum": {
+            "attacker": 0,
+            "defender": 3
+          },
+          "hp": {
+            "attacker": 0,
+            "defender": 100
+          }
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 6,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 0,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": -1
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 5,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 0,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -1
+        }
+      ],
+      "traveled": true,
+      "conquestEligible": true,
+      "points": {
+        "attacker": 0,
+        "defender": 9
+      },
+      "tactics": {
+        "attacker": {
+          "id": "ambush",
+          "label": "Schattenangriff",
+          "icon": "🌑"
+        },
+        "defender": {
+          "id": "guard",
+          "label": "Fellbollwerk",
+          "icon": "🛡️"
+        }
+      },
+      "coinReward": 50,
+      "rewardedOwnerId": "c545eac6-dbb0-44d0-a820-00f6686f7084",
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-15T05:06:51.178Z"
+    },
+    {
+      "id": "676f39ca-327a-4279-b1f1-14583a80ce12",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Grey",
+      "defenderName": "Rogger",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "icon": "🌒",
+          "attacker": 180,
+          "defender": 142,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 38,
+          "event": "Grey kontert blitzschnell mit Scharfer Instinkt — Rogger hat dem nichts entgegenzusetzen!",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 1,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 58
+          }
+        },
+        {
+          "label": "Erster Sprung",
+          "icon": "💨",
+          "attacker": 158,
+          "defender": 119,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 39,
+          "event": "Doppelsprung! Grey durchbricht die Deckung von Rogger spektakulär!",
+          "attackerMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "defenderMove": {
+            "id": "krallenhieb",
+            "name": "Krallenhieb",
+            "type": "attack"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 2,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 16
+          }
+        },
+        {
+          "label": "Pfotenwirbel",
+          "icon": "🐾",
+          "attacker": 168,
+          "defender": 127,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 41,
+          "event": "Ein perfekt getimter Doppelsprung von Grey erschüttert Rogger bis auf die Krallenspitzen!",
+          "attackerMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 10
+          }
+        },
+        {
+          "label": "Revierduell",
+          "icon": "⚔️",
+          "attacker": 142,
+          "defender": 88,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 54,
+          "event": "Grey setzt mit Fellpanzer einen Volltreffer und lässt Rogger taumeln!",
+          "attackerMove": {
+            "id": "fellpanzer",
+            "name": "Fellpanzer",
+            "type": "defense"
+          },
+          "defenderMove": {
+            "id": "krallenhieb",
+            "name": "Krallenhieb",
+            "type": "attack"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 10
+          }
+        },
+        {
+          "label": "Nervenprobe",
+          "icon": "🔥",
+          "attacker": 185,
+          "defender": 114,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 71,
+          "event": "Scharfer Instinkt! Grey durchbricht die Deckung von Rogger spektakulär!",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "damage": 42,
+          "finisher": true,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 0
+          }
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 5,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 3,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": 0
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 5,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 6,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -2
+        }
+      ],
+      "traveled": false,
+      "conquestEligible": false,
+      "points": {
+        "attacker": 10,
+        "defender": 0
+      },
+      "tactics": {
+        "attacker": {
+          "id": "balanced",
+          "label": "Ausgewogen",
+          "icon": "⚖️"
+        },
+        "defender": {
+          "id": "ambush",
+          "label": "Schattenangriff",
+          "icon": "🌑"
+        }
+      },
+      "coinReward": 50,
+      "rewardedOwnerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-15T05:07:15.325Z"
+    },
+    {
+      "id": "a72ac569-80a6-48b7-ae69-86fbcae301dc",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "attackerName": "Grey",
+      "defenderName": "Rogger",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "3250eab7-a950-4fcb-a0f2-e9c7ff02b1e4",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "icon": "🌒",
+          "attacker": 190,
+          "defender": 118,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 72,
+          "event": "Grey kontert blitzschnell mit Scharfer Instinkt — Rogger hat dem nichts entgegenzusetzen!",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 1,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 58
+          }
+        },
+        {
+          "label": "Erster Sprung",
+          "icon": "💨",
+          "attacker": 175,
+          "defender": 101,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 74,
+          "event": "Grey setzt mit Krallenhieb einen Volltreffer und lässt Rogger taumeln!",
+          "attackerMove": {
+            "id": "krallenhieb",
+            "name": "Krallenhieb",
+            "type": "attack"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 2,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 16
+          }
+        },
+        {
+          "label": "Pfotenwirbel",
+          "icon": "🐾",
+          "attacker": 169,
+          "defender": 104,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 65,
+          "event": "Doppelsprung! Grey durchbricht die Deckung von Rogger spektakulär!",
+          "attackerMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "defenderMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 10
+          }
+        },
+        {
+          "label": "Revierduell",
+          "icon": "⚔️",
+          "attacker": 156,
+          "defender": 81,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 75,
+          "event": "Ein perfekt getimter Fellpanzer von Grey erschüttert Rogger bis auf die Krallenspitzen!",
+          "attackerMove": {
+            "id": "fellpanzer",
+            "name": "Fellpanzer",
+            "type": "defense"
+          },
+          "defenderMove": {
+            "id": "fellpanzer",
+            "name": "Fellpanzer",
+            "type": "defense"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 10
+          }
+        },
+        {
+          "label": "Nervenprobe",
+          "icon": "🔥",
+          "attacker": 200,
+          "defender": 101,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 98,
+          "event": "Grey kontert blitzschnell mit Scharfer Instinkt — Rogger hat dem nichts entgegenzusetzen!",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "damage": 42,
+          "finisher": true,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 0
+          }
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 3,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -1
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 2,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 4,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -1
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 2,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -1
+        }
+      ],
+      "traveled": false,
+      "conquestEligible": false,
+      "points": {
+        "attacker": 10,
+        "defender": 0
+      },
+      "tactics": {
+        "attacker": {
+          "id": "balanced",
+          "label": "Ausgewogen",
+          "icon": "⚖️"
+        },
+        "defender": {
+          "id": "guard",
+          "label": "Fellbollwerk",
+          "icon": "🛡️"
+        }
+      },
+      "coinReward": 50,
+      "rewardedOwnerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-15T05:09:03.265Z"
+    },
+    {
+      "id": "0ce36129-2bd6-4c6f-8dcc-b0711e46257b",
+      "attackerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "defenderCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "attackerName": "Grey",
+      "defenderName": "Penelope",
+      "winnerCatId": "1d6fc84b-1f0c-4402-8cdf-f57b3e578e5a",
+      "winnerName": "Grey",
+      "loserCatId": "6705ca1e-231d-4d34-b82c-9fb0b40c320e",
+      "rounds": [
+        {
+          "label": "Anschleichen",
+          "icon": "🌒",
+          "attacker": 201,
+          "defender": 134,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 67,
+          "event": "Grey kontert blitzschnell mit Scharfer Instinkt — Penelope hat dem nichts entgegenzusetzen!",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 1,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 58
+          }
+        },
+        {
+          "label": "Erster Sprung",
+          "icon": "💨",
+          "attacker": 170,
+          "defender": 125,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 45,
+          "event": "Krallenhieb! Grey durchbricht die Deckung von Penelope spektakulär!",
+          "attackerMove": {
+            "id": "krallenhieb",
+            "name": "Krallenhieb",
+            "type": "attack"
+          },
+          "defenderMove": {
+            "id": "krallenhieb",
+            "name": "Krallenhieb",
+            "type": "attack"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 2,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 16
+          }
+        },
+        {
+          "label": "Pfotenwirbel",
+          "icon": "🐾",
+          "attacker": 189,
+          "defender": 134,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 54,
+          "event": "Ein perfekt getimter Doppelsprung von Grey erschüttert Penelope bis auf die Krallenspitzen!",
+          "attackerMove": {
+            "id": "doppelsprung",
+            "name": "Doppelsprung",
+            "type": "agility"
+          },
+          "defenderMove": {
+            "id": "krallenhieb",
+            "name": "Krallenhieb",
+            "type": "attack"
+          },
+          "damage": 42,
+          "finisher": false,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 10
+          }
+        },
+        {
+          "label": "Revierduell",
+          "icon": "⚔️",
+          "attacker": 157,
+          "defender": 139,
+          "winner": "attacker",
+          "critical": false,
+          "close": false,
+          "points": 1,
+          "margin": 18,
+          "event": "Penelope kann Fellpanzer von Grey nur schwer kontern.",
+          "attackerMove": {
+            "id": "fellpanzer",
+            "name": "Fellpanzer",
+            "type": "defense"
+          },
+          "defenderMove": {
+            "id": "fellpanzer",
+            "name": "Fellpanzer",
+            "type": "defense"
+          },
+          "damage": 19,
+          "finisher": false,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 10
+          }
+        },
+        {
+          "label": "Nervenprobe",
+          "icon": "🔥",
+          "attacker": 205,
+          "defender": 144,
+          "winner": "attacker",
+          "critical": true,
+          "close": false,
+          "points": 2,
+          "margin": 61,
+          "event": "Grey kontert blitzschnell mit Scharfer Instinkt — Penelope hat dem nichts entgegenzusetzen!",
+          "attackerMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "defenderMove": {
+            "id": "scharfer_instinkt",
+            "name": "Scharfer Instinkt",
+            "type": "instinct"
+          },
+          "damage": 42,
+          "finisher": true,
+          "momentum": {
+            "attacker": 3,
+            "defender": 0
+          },
+          "hp": {
+            "attacker": 100,
+            "defender": 0
+          }
+        }
+      ],
+      "abilityChanges": [
+        {
+          "winnerAbilityId": "krallenhieb",
+          "winnerName": "Krallenhieb",
+          "winnerChange": 6,
+          "loserAbilityId": "krallenhieb",
+          "loserName": "Krallenhieb",
+          "loserChange": -1
+        },
+        {
+          "winnerAbilityId": "doppelsprung",
+          "winnerName": "Doppelsprung",
+          "winnerChange": 6,
+          "loserAbilityId": "doppelsprung",
+          "loserName": "Doppelsprung",
+          "loserChange": -3
+        },
+        {
+          "winnerAbilityId": "scharfer_instinkt",
+          "winnerName": "Scharfer Instinkt",
+          "winnerChange": 0,
+          "loserAbilityId": "scharfer_instinkt",
+          "loserName": "Scharfer Instinkt",
+          "loserChange": -2
+        },
+        {
+          "winnerAbilityId": "fellpanzer",
+          "winnerName": "Fellpanzer",
+          "winnerChange": 3,
+          "loserAbilityId": "fellpanzer",
+          "loserName": "Fellpanzer",
+          "loserChange": -2
+        }
+      ],
+      "traveled": false,
+      "conquestEligible": false,
+      "points": {
+        "attacker": 9,
+        "defender": 0
+      },
+      "tactics": {
+        "attacker": {
+          "id": "balanced",
+          "label": "Ausgewogen",
+          "icon": "⚖️"
+        },
+        "defender": {
+          "id": "balanced",
+          "label": "Ausgewogen",
+          "icon": "⚖️"
+        }
+      },
+      "coinReward": 50,
+      "rewardedOwnerId": "212534aa-dee6-4e18-9243-822ba4dc13a9",
+      "appliedItems": {
+        "attacker": [],
+        "defender": []
+      },
+      "capturedTerritoryId": null,
+      "createdAt": "2026-07-15T05:09:27.264Z"
+    }
+  ],
+  "powerItems": [
+    {
+      "id": "47716318-446d-4cae-8e36-7f2988300dbf",
+      "abilityId": "krallenhieb",
+      "name": "Krallenhieb-Boost",
+      "type": "attack",
+      "lat": 47.233021605852315,
+      "lng": 7.656192663563399,
+      "territoryId": null,
+      "boost": 5,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.445Z"
+    },
+    {
+      "id": "5c1b0dad-f854-46e4-aee5-a868b278df44",
+      "abilityId": "doppelsprung",
+      "name": "Doppelsprung-Boost",
+      "type": "agility",
+      "lat": 47.23339288184563,
+      "lng": 7.654307237056761,
+      "territoryId": null,
+      "boost": 6,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "c16ffb2f-d4e8-442a-ac0d-f4d0d6f7a469",
+      "abilityId": "nachtjaeger",
+      "name": "Nachtjäger-Boost",
+      "type": "instinct",
+      "lat": 47.23244522530229,
+      "lng": 7.6530117232687,
+      "territoryId": null,
+      "boost": 6,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "53a0a53c-daef-4765-ba1c-ff70e27361b6",
+      "abilityId": "fellpanzer",
+      "name": "Fellpanzer-Boost",
+      "type": "defense",
+      "lat": 47.23374370085478,
+      "lng": 7.655503226805441,
+      "territoryId": null,
+      "boost": 8,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "9f5e8119-fb18-4764-99ab-eb2e7d63a145",
+      "abilityId": "revierbruell",
+      "name": "Reviergebrüll-Boost",
+      "type": "territory",
+      "lat": 47.23159138601202,
+      "lng": 7.654493633726551,
+      "territoryId": null,
+      "boost": 9,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "ca496033-1342-4fa1-adb9-271a88b67028",
+      "abilityId": "blitzpfote",
+      "name": "Blitzpfote-Boost",
+      "type": "attack",
+      "lat": 47.232128990155985,
+      "lng": 7.652898294320008,
+      "territoryId": null,
+      "boost": 10,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "3233a758-2edc-4a0b-ac4f-025c007deb94",
+      "abilityId": "schattenlauf",
+      "name": "Schattenlauf-Boost",
+      "type": "agility",
+      "lat": 47.23198190654,
+      "lng": 7.655265759438269,
+      "territoryId": null,
+      "boost": 5,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "2be890a5-8c3f-4f29-a54f-a260aab5bcba",
+      "abilityId": "scharfer_instinkt",
+      "name": "Scharfer Instinkt-Boost",
+      "type": "instinct",
+      "lat": 47.23379697692283,
+      "lng": 7.653357450766539,
+      "territoryId": null,
+      "boost": 7,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "a73706b0-0908-4b3d-830f-3a813d3dd690",
+      "abilityId": "neun_leben",
+      "name": "Neun Leben-Boost",
+      "type": "defense",
+      "lat": 47.233560650043295,
+      "lng": 7.654019906042907,
+      "territoryId": null,
+      "boost": 11,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "b55f44f7-eab2-44a1-b197-328dab6ffa54",
+      "abilityId": "maeusejaeger",
+      "name": "Mäusejäger-Boost",
+      "type": "attack",
+      "lat": 47.23166062455033,
+      "lng": 7.655403644458017,
+      "territoryId": null,
+      "boost": 5,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "c43f4ec2-889a-49a3-ac0e-307811c8aef4",
+      "abilityId": "dachakrobat",
+      "name": "Dachakrobat-Boost",
+      "type": "agility",
+      "lat": 47.23252998532643,
+      "lng": 7.654323760784641,
+      "territoryId": null,
+      "boost": 11,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    },
+    {
+      "id": "f8c5fc54-72a6-48c5-8bc7-8a6c9b94b0b7",
+      "abilityId": "adlerauge",
+      "name": "Adlerauge-Boost",
+      "type": "instinct",
+      "lat": 47.23256959226666,
+      "lng": 7.655278659723931,
+      "territoryId": null,
+      "boost": 15,
+      "collectedByCatId": null,
+      "respawnAt": null,
+      "createdAt": "2026-07-12T05:36:06.446Z"
+    }
+  ],
+  "geocodeCache": {}
+}
